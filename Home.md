@@ -10,4 +10,6 @@
 - [Speckle masking in astronomy - Triple correlation theory and applications; **Lohmann, Weigelt & Wirnitzer (1983)**](https://www.osapublishing.org/DirectPDFAccess/B12C3664-D28D-FA5C-B6646949F8BCE3ED_27144/ao-22-24-4028.pdf?da=1&id=27144&seq=0&mobile=no)
 
 # Usage
-By now the only (and slowly) working program is speckle_gen.R
+How to use specklestar you can read in the package vignette. After installation type:
+
+browseVignettes(package = 'specklestar')
